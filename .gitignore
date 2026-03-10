@@ -1,0 +1,45 @@
+# Secrets and API Keys
+.env
+.env.local
+.env.*
+*.key
+*.pem
+
+# API Tokens (MFA, Telegram, etc.)
+*token*
+*api-key*
+*mfa*
+*secret*
+
+# Obsidian
+.obsidian/
+.trash/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Logs
+*.log
+mcp_debug_output.txt
+mcp_check2.txt
+test_err.log
+test_out.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local configs (may contain paths)
+.openclaw/
